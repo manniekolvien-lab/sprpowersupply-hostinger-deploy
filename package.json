@@ -1,0 +1,7 @@
+{
+  "name": "sprpowersupply-static-deploy",
+  "private": true,
+  "scripts": {
+    "build": "echo Static deployment files are ready"
+  }
+}

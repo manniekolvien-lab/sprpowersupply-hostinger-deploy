@@ -1,0 +1,19 @@
+{
+  "name": "SPR Power Supply",
+  "short_name": "SPR",
+  "icons": [
+    {
+      "src": "/assets/materials/logo/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/materials/logo/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ca3828",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

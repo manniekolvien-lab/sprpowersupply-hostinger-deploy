@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#f7f9fb"/>
+  <text x="70" y="78" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2933">Stability test workflow</text>
+  <text x="70" y="116" font-family="Arial, sans-serif" font-size="18" fill="#52606d">Use waveform checks and loop-gain data before release.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="92" y="180" width="235" height="125" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="126" y="229" font-size="25" font-weight="700" fill="#1f2933">Start-up</text>
+    <text x="126" y="263" font-size="16" fill="#52606d">Overshoot</text>
+    <text x="126" y="287" font-size="16" fill="#52606d">Hiccup mode</text>
+
+    <rect x="483" y="180" width="235" height="125" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="517" y="229" font-size="25" font-weight="700" fill="#1f2933">Load step</text>
+    <text x="517" y="263" font-size="16" fill="#52606d">Recovery time</text>
+    <text x="517" y="287" font-size="16" fill="#52606d">Ringing</text>
+
+    <rect x="874" y="180" width="235" height="125" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="908" y="229" font-size="25" font-weight="700" fill="#1f2933">Ripple</text>
+    <text x="908" y="263" font-size="16" fill="#52606d">Probe setup</text>
+    <text x="908" y="287" font-size="16" fill="#52606d">Noise spikes</text>
+
+    <rect x="300" y="430" width="235" height="125" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="334" y="479" font-size="25" font-weight="700" fill="#1f2933">Bode plot</text>
+    <text x="334" y="513" font-size="16" fill="#52606d">Loop gain</text>
+    <text x="334" y="537" font-size="16" fill="#52606d">Phase margin</text>
+
+    <rect x="665" y="430" width="235" height="125" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="699" y="479" font-size="25" font-weight="700" fill="#1f2933">Corner cases</text>
+    <text x="699" y="513" font-size="16" fill="#52606d">Light load</text>
+    <text x="699" y="537" font-size="16" fill="#52606d">Hot and cold</text>
+  </g>
+  <g stroke="#7b8794" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M327 242 H474"/>
+    <path d="M718 242 H865"/>
+    <path d="M560 306 L455 424"/>
+    <path d="M642 306 L745 424"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7b8794"/>
+    </marker>
+  </defs>
+  <rect x="150" y="620" width="900" height="54" rx="8" fill="#eef2f7"/>
+  <text x="190" y="653" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1f2933">Repeat checks at min/max input, light/full load, and expected temperature.</text>
+</svg>

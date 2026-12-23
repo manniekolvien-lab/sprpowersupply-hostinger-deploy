@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#f7f9fb"/>
+  <text x="70" y="78" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2933">Power supply topology map</text>
+  <text x="70" y="116" font-family="Arial, sans-serif" font-size="18" fill="#52606d">Choose the converter family before tuning the loop.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="78" y="176" width="190" height="120" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="112" y="222" font-size="27" font-weight="700" fill="#0f766e">Buck</text>
+    <text x="112" y="255" font-size="17" fill="#394b59">Step-down</text>
+    <text x="112" y="280" font-size="15" fill="#52606d">High efficiency</text>
+
+    <rect x="354" y="176" width="190" height="120" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="388" y="222" font-size="27" font-weight="700" fill="#0f766e">Boost</text>
+    <text x="388" y="255" font-size="17" fill="#394b59">Step-up</text>
+    <text x="388" y="280" font-size="15" fill="#52606d">Higher ripple</text>
+
+    <rect x="630" y="176" width="210" height="120" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="664" y="222" font-size="27" font-weight="700" fill="#0f766e">Buck-boost</text>
+    <text x="664" y="255" font-size="17" fill="#394b59">Wide input</text>
+    <text x="664" y="280" font-size="15" fill="#52606d">More stress</text>
+
+    <rect x="926" y="176" width="190" height="120" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="960" y="222" font-size="27" font-weight="700" fill="#0f766e">Flyback</text>
+    <text x="960" y="255" font-size="17" fill="#394b59">Isolated</text>
+    <text x="960" y="280" font-size="15" fill="#52606d">Low cost</text>
+
+    <rect x="238" y="420" width="250" height="125" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="272" y="466" font-size="26" font-weight="700" fill="#2563a8">Forward</text>
+    <text x="272" y="499" font-size="17" fill="#394b59">Medium power</text>
+    <text x="272" y="524" font-size="15" fill="#52606d">Lower output ripple</text>
+
+    <rect x="710" y="420" width="250" height="125" rx="10" fill="#ffffff" stroke="#bdc8d3" stroke-width="2"/>
+    <text x="744" y="466" font-size="26" font-weight="700" fill="#2563a8">LLC resonant</text>
+    <text x="744" y="499" font-size="17" fill="#394b59">High efficiency</text>
+    <text x="744" y="524" font-size="15" fill="#52606d">Tighter tuning</text>
+  </g>
+  <g stroke="#7b8794" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M268 236 H345"/>
+    <path d="M544 236 H621"/>
+    <path d="M840 236 H917"/>
+    <path d="M455 298 L390 414"/>
+    <path d="M760 298 L810 414"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7b8794"/>
+    </marker>
+  </defs>
+  <rect x="150" y="610" width="900" height="54" rx="8" fill="#e7f1f1"/>
+  <text x="190" y="643" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1f2933">Reference designs still need checking against your input range, load profile, and layout.</text>
+</svg>
